@@ -10,3 +10,7 @@
 ![Diagramme conceptuel de la base de données](documentation/diagramme.svg)
 
 [Commentaire du diagramme](documentation/commentaire_diagramme.md)
+
+#### Extraction des données de Wikidata
+
+[Requêtes SPARQL](documentation/SPARQL.md)
