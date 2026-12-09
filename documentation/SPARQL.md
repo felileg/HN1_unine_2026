@@ -19,7 +19,8 @@ WHERE {
   ?person wdt:P569 ?birthdate # date de naissance
           BIND(year(?birthdate) as ?birthyear). # année de naissance
   ?person wdt:P570 ?deathdate # date de mort
-          BIND(year(?deathdate) as ?deathyear). # année de mort
+          BIND(year(?deathdate) as ?deathyear) # année de mort
+          FILTER(xsd:integer(?deathyear) > 1950) # filtrer après 1950
   
   OPTIONAL {
     ?person wdt:P21 ?gender. # stocke le genre (optionnel)
