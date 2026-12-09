@@ -8,11 +8,11 @@ WHERE {
 
   ?person wdt:P31 wd:Q5; # tout humain 
           wdt:P1196 wd:Q8454; # mort de peine capitale
-          wdt:P20 ?deathplace. # lieu de mort
+          wdt:P20 ?deathplace. # lieu de mort = ?deathplace
   
-  ?deathplace wdt:P17 wd:Q30.
-  ?deathplace rdfs:label ?deathplace_label.
-  FILTER(LANG(?deathplace_label) = 'en')
+  ?deathplace wdt:P17 wd:Q30. # ?deathplace a comme pays USA
+  ?deathplace rdfs:label ?deathplace_label. # récupérer son label
+  FILTER(LANG(?deathplace_label) = 'en') # filtrer en anglais
   
   ?person rdfs:label ?person_label # récupérer son label
           FILTER(LANG(?person_label)='en'). # filtrer en anglais
@@ -23,12 +23,12 @@ WHERE {
   
   OPTIONAL {
     ?person wdt:P21 ?gender. # stocke le genre (optionnel)
-    ?gender rdfs:label ?gender_label.
-    FILTER(LANG(?gender_label) = 'en')
+    ?gender rdfs:label ?gender_label. # récupère son label
+    FILTER(LANG(?gender_label) = 'en') # filtrer en anglais
     }
   
   OPTIONAL {
-    ?person wdt:P1399 ?conviction.
+    ?person wdt:P1399 ?conviction. # idem avec motif de condamnation
     ?conviction rdfs:label ?conviction_label.
     FILTER(LANG(?conviction_label) = 'en')
     }
