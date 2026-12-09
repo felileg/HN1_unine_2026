@@ -35,6 +35,6 @@ WHERE {
 }
 ```
 
-Problèmes jusqu'à présent:
-- certaines personnes ont deux raison de mort, lignes dupliquées
-- filtre par langue anglaise probablement pas un problème car Etats-Unis, mais à affiner si possible
+Problèmes rencontrés jusqu'à présent:
+- Certaines personnes ont deux raison de mort, donc lignes dupliquées ;
+- Le filtre par langue anglaise n'est probablement pas un problème car la population est uniquement américaine, mais à affiner si possible
